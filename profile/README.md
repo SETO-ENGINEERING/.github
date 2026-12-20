@@ -1,70 +1,30 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diablez/diablez/main/assets/continuum-dark-static.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/diablez/diablez/main/assets/continuum-light-static.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diablez/diablez/main/assets/continuum-dark.svg">
+    <img src="https://raw.githubusercontent.com/diablez/diablez/main/assets/continuum-light.svg" width="800" alt="Dynamic Continuum: a mathematical field of 70 flowing curves">
+  </picture>
+</p>
+
 # SETO Engineering
 
-**Independent engineering and open-source development.**
+Independent engineering across software, robotics, AI, and design.
 
-Building practical, reusable tools across software, systems, and hardware.
+We build developer tools and desktop interfaces, and experiment with how software and hardware can work together. SETO takes its name from the Nepali word *seto* (सेतो), meaning “white.”
 
-SETO is an independent engineering initiative focused on developing accessible software, exploring technical systems, and improving the workflows used to build and maintain them.
+## Public work
 
-Our work combines software engineering, automation, developer tooling, and applied engineering. We aim to create solutions that are understandable, maintainable, and useful beyond their original projects.
-
-## What We Do
-
-- **Developer Tools** — Utilities for development workflows, repository analysis, visualization, and automation.
-- **Software & Libraries** — Reusable components, packages, and tools designed for integration into other projects.
-- **Systems Engineering** — Exploring software integration, embedded systems, and engineering infrastructure.
-- **Research & Development** — Investigating technical problems, evaluating approaches, and documenting reproducible solutions.
-
-## Open-Source Projects
-
-### [neumorphic_widgets](https://github.com/SETO-ENGINEERING/neumorphic_widgets)
-
-A Flutter package providing reusable neumorphic interface widgets.
-
-Additional engineering projects are under development. Public releases and documentation will be made available as they are ready.
-
-## Engineering Principles
-
-**Practicality**  
-Build solutions that address real problems and remain useful outside their original development environment.
-
-**Transparency**  
-Document design decisions, limitations, dependencies, and verification results.
-
-**Reproducibility**  
-Prioritize maintainable code, consistent development environments, and testable implementations.
-
-**Accessibility**  
-Support free and open-source software, shared knowledge, and opportunities for community participation.
-
-**Continuous Improvement**  
-Treat software as an evolving engineering system, incorporating feedback, testing, and ongoing refinement.
-
-## Collaboration
-
-SETO welcomes constructive feedback, technical discussion, and open-source contributions.
-
-Contributions and issues can be submitted through the relevant public repositories. For engineering inquiries or potential collaboration, contact us directly.
-
-## Support Open Source
-
-We support open-source engineering tools and shared knowledge.
-
-Community participation, feedback, documentation, and voluntary financial support can all help sustain the development and maintenance of open-source projects.
+- **[neumorphic_widgets](https://github.com/SETO-ENGINEERING/neumorphic_widgets)** · Reusable neumorphic interface widgets for Flutter.
 
 ## Contact
 
-**Website:** [seto.engineering](https://seto.engineering)  
-**Email:** [contact@seto.engineering](mailto:contact@seto.engineering)  
-**GitHub:** [SETO-ENGINEERING](https://github.com/SETO-ENGINEERING)
-
----
-
-*Engineering practical solutions. Sharing what we learn.*
+For engineering enquiries or collaborations: [contact@seto.engineering](mailto:contact@seto.engineering) · [seto.engineering](https://seto.engineering)
 
 ---
 
 SETO™ · Unbound™
 
 Original SETO brand artwork. All rights reserved.
+
 Individual repositories are governed by their own licence terms, where provided.
