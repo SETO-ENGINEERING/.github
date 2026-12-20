@@ -48,7 +48,7 @@ Contributions and issues can be submitted through the relevant public repositori
 
 ## Support Open Source
 
-We believe useful engineering software should remain accessible without requiring payment.
+We support open-source engineering tools and shared knowledge.
 
 Community participation, feedback, documentation, and voluntary financial support can all help sustain the development and maintenance of open-source projects.
 
