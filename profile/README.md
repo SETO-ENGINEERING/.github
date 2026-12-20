@@ -61,3 +61,10 @@ Community participation, feedback, documentation, and voluntary financial suppor
 ---
 
 *Engineering practical solutions. Sharing what we learn.*
+
+---
+
+SETO™ · Unbound™
+
+Original SETO brand artwork. All rights reserved.
+Individual repositories are governed by their own licence terms, where provided.
